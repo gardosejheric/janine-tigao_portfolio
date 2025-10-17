@@ -1,0 +1,211 @@
+/* Base styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #1e2a47, #f5bc42); /* Gradient background */
+  color: white;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Container for the whole profile */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Header section */
+.header {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.5); /* Transparent background for header */
+  padding: 40px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  
+}
+
+.header h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 1.2em;
+  color: #f1c40f;
+}
+
+/* Talents & Skills section */
+.talents-skills {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 0;
+}
+
+.talent, .skills {
+  width: 45%;
+  
+}
+
+.talent ul, .skills ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.talent li, .skills li {
+  font-size: 70px;
+  padding: 5px 0;
+  padding-left: 200px;
+}
+
+.talent h2, .skills h2 {
+  font-size: 70px;
+  margin-bottom: 10px;
+  padding-left: 200px;
+}
+
+/* Memories Section */
+.memories {
+  text-align: center;
+  margin: 40px 0;
+  font-size: 70px;
+  padding-top: 300px;
+
+}
+
+.memory-images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 100px;
+
+ 
+}
+
+.memory-images img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Personal Information Section */
+.personal-info {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.personal-info h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.personal-info ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.personal-info li {
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.footer-text {
+  font-size: 1.5em;
+  font-style: italic;
+  color: #f1c40f;
+}
+
+.footer p {
+  font-size: 1.2em;
+}
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  font-family: 'Segoe UI', sans-serif;
+  height: 100%;
+  scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero {
+  background-image: url('images/background.jpg');  /* Replace with your background image */
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  position: relative;
+}
+
+/* Overlay Color */
+.overlay {
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(250, 204, 72, 0.6));
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Content Wrapper */
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: 1200px;
+}
+
+/* Text Section */
+.text {
+  color: #fff;
+  max-width: 60%;
+}
+
+.text h1 {
+  font-size: 3.5em;
+  line-height: 1.1;
+  font-family: 'Georgia', serif;
+}
+
+.text .last-initial {
+  font-size: 2.8em;
+  display: block;
+  margin-top: 0.1em;
+}
+
+.text .course {
+  margin-top: 1em;
+  font-size: 1.3em;
+  font-weight: 300;
+}
+
+.text .verse {
+  margin-top: 1em;
+  font-size: 1.1em;
+  color: #ffeb8a;
+  line-height: 1.6;
+}
+
+/* Profile Image Style */
+.profile-img img {
+  width: 240px;
+  height: auto;
+  border-radius: 20px;
+  border: 5px solid black;
+  object-fit: cover;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
